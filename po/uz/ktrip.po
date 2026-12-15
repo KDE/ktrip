@@ -1,0 +1,342 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+# SPDX-FileCopyrightText: 2026 Mirzobek Idiyev <idiyevmh@gmail.com>
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: ktrip\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-09-06 00:49+0000\n"
+"PO-Revision-Date: 2026-12-14 17:00+0500\n"
+"Last-Translator: Mirzobek Idiyev <idiyevmh@gmail.com>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#, kde-format
+msgctxt "NAME OF TRANSLATORS"
+msgid "Your names"
+msgstr "Mirzobek Idiyev"
+
+#, kde-format
+msgctxt "EMAIL OF TRANSLATORS"
+msgid "Your emails"
+msgstr "idiyevmh@gmail.com"
+
+#: main.cpp:64
+#, kde-format
+msgid "KTrip"
+msgstr "KTrip"
+
+#: main.cpp:71
+#, kde-format
+msgid "Public transport assistant"
+msgstr "Jamoat transporti yordamçisi"
+
+#: main.cpp:75
+#, kde-format
+msgid "© 2019 KDE Community"
+msgstr "© 2019 KDE hamjamiyati"
+
+#: main.cpp:76
+#, kde-format
+msgid "Nicolas Fella"
+msgstr "Nicolas Fella"
+
+#: qml/BackendPage.qml:15 qml/Main.qml:59
+#, kde-format
+msgid "Providers"
+msgstr "Provayderlar"
+
+#: qml/BackendPage.qml:18
+#, kde-format
+msgid "Select the providers relevant for your area"
+msgstr "Hududingizga tegişli provayderlarni tanlang"
+
+#: qml/BackendPage.qml:25
+#, kde-format
+msgid "Save"
+msgstr "Saqlaş"
+
+#: qml/ConnectionDetailsPage.qml:17
+#, kde-format
+msgctxt "@title"
+msgid "Details"
+msgstr "Tafsilotlar"
+
+#: qml/ConnectionDetailsPage.qml:23
+#, kde-format
+msgctxt "book ticket"
+msgid "Book…"
+msgstr "Band qiliş…"
+
+#: qml/ConnectionDetailsPage.qml:55
+#, kde-format
+msgid "Walking (%1 minute)"
+msgid_plural "Walking (%1 minutes)"
+msgstr[0] "Piyoda (%1 daqiqa)"
+msgstr[1] "Piyoda (%1 daqiqa)"
+
+#: qml/ConnectionDetailsPage.qml:63
+#, kde-format
+msgid "Waiting (%1 minute)"
+msgid_plural "Waiting (%1 minutes)"
+msgstr[0] "Kutiş (%1 daqiqa)"
+msgstr[1] "Kutiş (%1 daqiqa)"
+
+#: qml/ConnectionDetailsPage.qml:71
+#, kde-format
+msgid "Transfer (%1 minute)"
+msgid_plural "Transfer (%1 minutes)"
+msgstr[0] "Almaşinuv (%1 daqiqa)"
+msgstr[1] "Almaşinuv (%1 daqiqa)"
+
+#: qml/ConnectionDetailsPage.qml:107
+#, kde-format
+msgid "Hide intermediate Stops"
+msgstr "Oraliq bekatlarni yaşiriş"
+
+#: qml/ConnectionDetailsPage.qml:107
+#, kde-format
+msgid "Show intermediate Stops"
+msgstr "Oraliq bekatlarni körsatiş"
+
+#: qml/ConnectionsPage.qml:15
+#, kde-format
+msgctxt "@title"
+msgid "Connections"
+msgstr "Qatnovlar"
+
+#: qml/ConnectionsPage.qml:61 qml/ConnectionsPage.qml:87
+#, kde-format
+msgid "%1 %2"
+msgstr "%1 %2"
+
+#: qml/ConnectionsPage.qml:67 qml/ConnectionsPage.qml:93
+#, kde-format
+msgid "+%1"
+msgstr "+%1"
+
+#: qml/ConnectionsPage.qml:77
+#, kde-format
+msgid "%1 change"
+msgid_plural "%1 changes"
+msgstr[0] "%1 almaşinuv"
+msgstr[1] "%1 almaşinuv"
+
+#: qml/ConnectionsPage.qml:109
+#, kde-format
+msgid "No connections found"
+msgstr "Qatnovlar topilmadi"
+
+#: qml/DeparturesPage.qml:20
+#, kde-format
+msgctxt "@title"
+msgid "Arrivals"
+msgstr "Kelişlar"
+
+#: qml/DeparturesPage.qml:20
+#, kde-format
+msgctxt "@title"
+msgid "Departures"
+msgstr "Jönaşlar"
+
+#: qml/DeparturesPage.qml:76
+#, kde-format
+msgid "No arrivals found."
+msgstr "Kelişlar topilmadi."
+
+#: qml/DeparturesPage.qml:76
+#, kde-format
+msgid "No departures found."
+msgstr "Jönaşlar topilmadi."
+
+#: qml/Main.qml:36
+#, kde-format
+msgid "Journey"
+msgstr "Safar"
+
+#: qml/Main.qml:46
+#, kde-format
+msgid "Departures"
+msgstr "Jönaşlar"
+
+#: qml/Main.qml:64
+#, kde-format
+msgid "About KTrip"
+msgstr "KTrip haqida"
+
+#: qml/QueryPage.qml:33
+#, kde-format
+msgctxt "@title"
+msgid "Query Departures"
+msgstr "Jönaşlarni qidiriş"
+
+#: qml/QueryPage.qml:33
+#, kde-format
+msgctxt "@title"
+msgid "Start Journey"
+msgstr "Safarni boşlaş"
+
+#: qml/QueryPage.qml:37
+#, kde-format
+msgid "No providers enabled"
+msgstr "Yoqilgan provayderlar yöq"
+
+#: qml/QueryPage.qml:42
+#, kde-format
+msgid "Configure providers"
+msgstr "Provayderlarni sozlaş"
+
+#: qml/QueryPage.qml:62 qml/QueryPage.qml:93
+#, kde-format
+msgctxt "departure train station"
+msgid "Select Departure Stop"
+msgstr "Jönaş bekatini tanlaş"
+
+#: qml/QueryPage.qml:75 qml/QueryPage.qml:108
+#, kde-format
+msgctxt "arrival train station"
+msgid "Select Arrival Stop"
+msgstr "Keliş bekatini tanlaş"
+
+#: qml/QueryPage.qml:92
+#, kde-format
+msgctxt "departure train station"
+msgid "From:"
+msgstr "Qayerdan:"
+
+#: qml/QueryPage.qml:107
+#, kde-format
+msgctxt "arrival train station"
+msgid "To:"
+msgstr "Qayerga:"
+
+#: qml/QueryPage.qml:129
+#, kde-format
+msgctxt "departure and arrival stops"
+msgid "Swap departure and arrival"
+msgstr "Jönaş va keliş bekatlarini almaştiriş"
+
+#: qml/QueryPage.qml:144
+#, kde-format
+msgctxt "train or bus departure"
+msgid "Departure"
+msgstr "Jönaş"
+
+#: qml/QueryPage.qml:147
+#, kde-format
+msgctxt "train or bus arrival"
+msgid "Arrival"
+msgstr "Keliş"
+
+#: qml/QueryPage.qml:160
+#, kde-format
+msgctxt "train or bus departure"
+msgid "Departure time"
+msgstr "Jönaş vaqti"
+
+#: qml/QueryPage.qml:160
+#, kde-format
+msgctxt "train or bus arrival"
+msgid "Arrival time"
+msgstr "Keliş vaqti"
+
+#: qml/QueryPage.qml:171
+#, kde-format
+msgctxt "@action:button"
+msgid "Search Departures"
+msgstr "Jönaşlarni qidiriş"
+
+#: qml/QueryPage.qml:171
+#, kde-format
+msgctxt "@action:button"
+msgid "Search Journey"
+msgstr "Safarni qidiriş"
+
+#: qml/QueryPage.qml:221
+#, kde-format
+msgid "Mode of transportation"
+msgstr "Transport turi"
+
+#: qml/QueryPage.qml:227
+#, kde-format
+msgctxt "journey query search constraint, title"
+msgid "Long distance trains"
+msgstr "Uzoq masofali poyezdlar"
+
+#: qml/QueryPage.qml:228
+#, kde-format
+msgctxt "journey query search constraint, description"
+msgid "High speed or intercity trains"
+msgstr "Tezyurar yoki şaharlararo poyezdlar"
+
+#: qml/QueryPage.qml:237
+#, kde-format
+msgctxt "journey query search constraint, title"
+msgid "Local trains"
+msgstr "Mahalliy poyezdlar"
+
+#: qml/QueryPage.qml:238
+#, kde-format
+msgctxt "journey query search constraint, description"
+msgid "Regional or local trains"
+msgstr "Mintaqaviy yoki mahalliy poyezdlar"
+
+#: qml/QueryPage.qml:247
+#, kde-format
+msgctxt "journey query search constraint, title"
+msgid "Rapid transit"
+msgstr "Tezkor jamoat transporti"
+
+#: qml/QueryPage.qml:248
+#, kde-format
+msgctxt "journey query search constraint, description"
+msgid "Rapid transit, metro, trams"
+msgstr "Tezkor transport, metro, tramvaylar"
+
+#: qml/QueryPage.qml:257
+#, kde-format
+msgctxt "journey query search constraint, title"
+msgid "Bus"
+msgstr "Avtobus"
+
+#: qml/QueryPage.qml:258
+#, kde-format
+msgctxt "journey query search constraint, description"
+msgid "Local or regional bus services"
+msgstr "Mahalliy yoki mintaqaviy avtobus xizmatlari"
+
+#: qml/QueryPage.qml:267
+#, kde-format
+msgctxt "journey query search constraint, title"
+msgid "Ferry"
+msgstr "Parom"
+
+#: qml/QueryPage.qml:268
+#, kde-format
+msgctxt "journey query search constraint, description"
+msgid "Boats or ferries"
+msgstr "Qayiqlar yoki paromlar"
+
+#: qml/QueryPage.qml:277
+#, kde-format
+msgctxt "journey query search constraint, title"
+msgid "Ride sharing"
+msgstr "Hamroh safar"
+
+#: qml/QueryPage.qml:278
+#, kde-format
+msgctxt "journey query search constraint, description"
+msgid "Hitch a ride"
+msgstr "Yöl-yölakay ulovda ketiş"
+
+#: qml/QueryPage.qml:287
+#, kde-format
+msgctxt "journey query search constraint, title"
+msgid "Airplane"
+msgstr "Samolyot"
