@@ -47,6 +47,7 @@
   <name xml:lang="sv">Ktripp</name>
   <name xml:lang="tr">K Gezi</name>
   <name xml:lang="uk">KTrip</name>
+  <name xml:lang="uz">KTrip</name>
   <name xml:lang="zh-TW">KTrip</name>
   <summary>Public transport navigator</summary>
   <summary xml:lang="ar">ملاح النقل العام</summary>
@@ -82,6 +83,7 @@
   <summary xml:lang="tr">Toplu Taşıma için Yol Bulucu</summary>
   <summary xml:lang="ug">ئاممىۋى قاتناش يولباشچىسى</summary>
   <summary xml:lang="uk">Навігатор громадським транспортом</summary>
+  <summary xml:lang="uz">Jamoat transporti navigatori</summary>
   <summary xml:lang="zh-TW">公共運輸導覽工具</summary>
   <description>
     <p>KTrip helps you navigate in public transport. It allows you to find journeys between specified locations, departures for a specific station and shows real-time delay and disruption information.</p>
@@ -117,6 +119,7 @@
     <p xml:lang="sv">Ktripp hjälper till att navigera i kollektivtrafik. Det låter dig söka efter resor mellan angivna platser, avgångar från en viss station, samt visar realtidsfördröjningar och störningsinformation.</p>
     <p xml:lang="tr">K Gezi, toplu taşımada yolunuzu bulmanıza yardımcı olur. Belirli konumlar arasındaki yolları, istasyon kalkışlarını, anlık gecikme ve iptal bilgilerini bulmanıza izin verir.</p>
     <p xml:lang="uk">KTrip допоможе вам у подорожах громадським транспортом. Програма надає змогу будувати маршрути між вказаними вами місцями, часом відправлення з певних станцій і показує в інтерактивному режимі дані щодо затримок і скасувань рейсів.</p>
+    <p xml:lang="uz">KTrip jamoat transportida yöl topişga yordam beradi. U belgilangan manzillar orasidagi safarlarni, muayyan bekatdan jönaşlarni topişga imkon beradi hamda real vaqtdagi keçikişlar va uzilişlar haqida maʼlumot körsatadi.</p>
     <p xml:lang="zh-TW">KTrip 幫助您在公共運輸上找到您的方向。它讓您尋找指定地點之間可用的旅程、顯示指定車站的出發時間，並可以即時告知您誤點與服務受影響的資訊。</p>
   </description>
   <screenshots>
@@ -156,6 +159,7 @@
       <caption xml:lang="sv">Resevisning</caption>
       <caption xml:lang="tr">Yolculuk görünümü</caption>
       <caption xml:lang="uk">Перегляд подорожі</caption>
+      <caption xml:lang="uz">Safar körinişi</caption>
       <caption xml:lang="zh-TW">旅程檢視</caption>
       <image width="1714" height="1631" type="source">https://cdn.kde.org/screenshots/ktrip/ktrip.png</image>
     </screenshot>
@@ -263,6 +267,7 @@
         <p xml:lang="sv">Plasma Mobile Gear 22.06 utgåva</p>
         <p xml:lang="tr">Plasma Mobile Gear 22.06 yayımı</p>
         <p xml:lang="uk">Випуск Plasma Mobile Gear 22.06</p>
+        <p xml:lang="uz">Plasma Mobile Gear 22.06 relizi</p>
         <p xml:lang="zh-CN">Plasma Mobile Gear 22.06 release</p>
         <p xml:lang="zh-TW">Plasma 行動 Gear 22.06 釋出</p>
         <ul>
@@ -292,6 +297,7 @@
           <li xml:lang="sv">Översättningsuppdateringar</li>
           <li xml:lang="tr">Çeviri güncellemeleri</li>
           <li xml:lang="uk">Оновлення перекладів</li>
+          <li xml:lang="uz">Tarjima yangilanişlari</li>
           <li xml:lang="zh-CN">翻译更新</li>
           <li xml:lang="zh-TW">翻譯更新</li>
         </ul>
@@ -328,6 +334,7 @@
           <li xml:lang="sv">Rätta program på Windows</li>
           <li xml:lang="tr">Windows üzerindeki uygulama simgesi düzeltildi.</li>
           <li xml:lang="uk">Виправлено піктограму програми у Windows</li>
+          <li xml:lang="uz">Windows da dastur nişonçasi bilan boğliq xatolik tuzatildi</li>
           <li xml:lang="zh-CN">修复 Windows 上的应用程序图标</li>
           <li xml:lang="zh-TW">修正 Windows 上的應用程式圖示。</li>
           <li>Code refactoring and improvements.</li>
@@ -356,6 +363,7 @@
           <li xml:lang="sv">Omstrukturering av kod och förbättringar</li>
           <li xml:lang="tr">Kodun yeniden yapılandırılması ve iyileştirmeler</li>
           <li xml:lang="uk">Переформатування та удосконалення програмного коду.</li>
+          <li xml:lang="uz">Kodni refaktoring qiliş va yaxşilaş.</li>
           <li xml:lang="zh-CN">代码重构和改进。</li>
           <li xml:lang="zh-TW">程式碼重構與改善。</li>
         </ul>
@@ -391,6 +399,7 @@
           <li xml:lang="sv">Omstrukturering av kod och förbättringar</li>
           <li xml:lang="tr">Kodun yeniden yapılandırılması ve iyileştirmeler</li>
           <li xml:lang="uk">Переформатування та удосконалення програмного коду.</li>
+          <li xml:lang="uz">Kodni refaktoring qiliş va yaxşilaş.</li>
           <li xml:lang="zh-CN">代码重构和改进。</li>
           <li xml:lang="zh-TW">程式碼重構與改善。</li>
         </ul>
@@ -433,6 +442,7 @@
         <p xml:lang="sv">Plasma Mobile Gear 21.06 utgåva</p>
         <p xml:lang="tr">Plasma Mobile Gear 21.06 yayımı</p>
         <p xml:lang="uk">Випуск Plasma Mobile Gear 21.06</p>
+        <p xml:lang="uz">Plasma Mobile Gear 21.06 relizi</p>
         <p xml:lang="zh-CN">Plasma Mobile Gear 21.06 release</p>
         <p xml:lang="zh-TW">Plasma 行動 Gear 21.06 釋出</p>
         <ul>
@@ -462,6 +472,7 @@
           <li xml:lang="sv">Visa rätt versionsnummer på sidan Om</li>
           <li xml:lang="tr">Hakkında sayfasında doğru sürüm numarası gösteriliyor.</li>
           <li xml:lang="uk">Реалізовано показ правильного номера версії на сторінці «Про програму»</li>
+          <li xml:lang="uz">«Haqida» sahifasida töğri versiya raqamini körsatiş</li>
           <li xml:lang="zh-CN">在关于页面中显示正确的版本号</li>
           <li xml:lang="zh-TW">在關於頁面顯示正確的版本號碼</li>
           <li>Fix app icon being unsharp in About page</li>
@@ -490,6 +501,7 @@
           <li xml:lang="sv">Rätta att programikonen är oskarp på sidan Om</li>
           <li xml:lang="tr">Hakkında sayfasındaki uygulama simgesinin bulanık olması düzeltildi.</li>
           <li xml:lang="uk">Виправлено розмиття піктограми програми на сторінці «Про програму»</li>
+          <li xml:lang="uz">«Haqida» sahifasida dastur nişonçasi xira körinişi tuzatildi</li>
           <li xml:lang="zh-CN">修复关于页面的应用图标不清晰的问题</li>
           <li xml:lang="zh-TW">修正在關於頁面中應用程式圖示不清晰的問題</li>
           <li>Fix text overflow in departures page</li>
@@ -518,6 +530,7 @@
           <li xml:lang="sv">Åtgärda textöverflöd på avgångssidan</li>
           <li xml:lang="tr">Kalkışlar sayfasındaki metin taşması düzeltildi.</li>
           <li xml:lang="uk">Виправлено переповнення вікна текстом на сторінці відправлень</li>
+          <li xml:lang="uz">Jönaşlar sahifasida matn toşib ketişi tuzatildi</li>
           <li xml:lang="zh-CN">修复离开页面中的文本溢出</li>
           <li xml:lang="zh-TW">修正出發頁面中文字超出頁面的問題</li>
           <li>Set proper category in desktop file</li>
@@ -546,6 +559,7 @@
           <li xml:lang="sv">Ange rätt kategori i skrivbordsfilen</li>
           <li xml:lang="tr">Masaüstü dosyasında uygun kategori ayarlandı.</li>
           <li xml:lang="uk">Встановлено належну категорію програми у файлі .desktop</li>
+          <li xml:lang="uz">Desktop faylida töğri toifa belgilandi</li>
           <li xml:lang="zh-CN">在 desktop 文件中设置适当的类别</li>
           <li xml:lang="zh-TW">在 .desktop 檔案中設定正確的分類</li>
         </ul>
