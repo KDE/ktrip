@@ -2,13 +2,14 @@
 # This file is distributed under the same license as the ktrip package.
 #
 # SPDX-FileCopyrightText: 2024-2026 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: ktrip\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-09-06 00:49+0000\n"
-"PO-Revision-Date: 2026-11-30 14:47+0200\n"
-"Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-23 10:47+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -67,7 +68,7 @@ msgstr "Saglabāt"
 #, kde-format
 msgctxt "@title"
 msgid "Details"
-msgstr "Informācija"
+msgstr "Sīkāka informācija"
 
 #: qml/ConnectionDetailsPage.qml:23
 #, kde-format
@@ -153,12 +154,12 @@ msgstr "Izbraukšanas"
 #: qml/DeparturesPage.qml:76
 #, kde-format
 msgid "No arrivals found."
-msgstr "Ierašanās nav atrastas"
+msgstr "Ierašanās nav atrastas."
 
 #: qml/DeparturesPage.qml:76
 #, kde-format
 msgid "No departures found."
-msgstr "Atiešanas nav atrastas."
+msgstr "Izbraukšanas nav atrastas."
 
 #: qml/Main.qml:36
 #, kde-format
@@ -179,7 +180,7 @@ msgstr "Par „KTrip“"
 #, kde-format
 msgctxt "@title"
 msgid "Query Departures"
-msgstr "Iegūt datus par izbraukšanām"
+msgstr "Meklēt izbraukšanas"
 
 #: qml/QueryPage.qml:33
 #, kde-format
@@ -201,13 +202,13 @@ msgstr "Konfigurēt datu sniedzējus"
 #, kde-format
 msgctxt "departure train station"
 msgid "Select Departure Stop"
-msgstr "Atlasiet izbraukšanas staciju"
+msgstr "Atlasīt izbraukšanas pieturu"
 
 #: qml/QueryPage.qml:75 qml/QueryPage.qml:108
 #, kde-format
 msgctxt "arrival train station"
 msgid "Select Arrival Stop"
-msgstr "Atlasiet ierašanās staciu"
+msgstr "Atlasīt ierašanās pieturu"
 
 #: qml/QueryPage.qml:92
 #, kde-format
@@ -398,7 +399,6 @@ msgstr "Lidmašīna"
 #~ msgstr "%1 %2"
 
 #, fuzzy
-#~| msgid "🇪🇺 European Union"
 #~ msgid "European Union"
 #~ msgstr "🇪🇺 Eiropas Savienība"
 
